@@ -1,0 +1,103 @@
+.navbar {
+    background-color: #2c3e50;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+
+
+.navbar-links {
+    display: flex;
+    gap: 24px;
+     background: rgba(44,62,80,0.92);
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(44,62,80,0.12);
+    padding: 8px 15px;
+    animation: navbarLinksFadeIn 0.7s;
+    height: 30px;
+}
+
+.navbar-link {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.2s;
+        padding: 6px 12px;
+    border-left: 4px solid #ebb747b4;
+    border-radius: 0 8px 8px 0;
+    background: rgba(236,240,241,0.04);
+    transition: 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.navbar-link:hover {
+    color: #f39c12;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 16px 8px;
+        background: linear-gradient(135deg, #2c3e50 70%, #34495e 100%);
+        box-shadow: 0 4px 24px rgba(44,62,80,0.18);
+        border-radius: 0 0 18px 18px;
+    }
+    .navbar-logo {
+        margin-bottom: 10px;
+        font-size: 1.7rem;
+        letter-spacing: 3px;
+        text-shadow: 1px 2px 8px #1a232b;
+    }
+    .navbar-links {
+        flex-direction: column;
+        gap: 16px;
+        width: 100%;
+        align-items: flex-start;
+        background: rgba(44,62,80,0.92);
+        border-radius: 12px;
+        box-shadow: 0 2px 12px rgba(44,62,80,0.12);
+        padding: 18px 10px;
+        animation: navbarLinksFadeIn 0.7s;
+    }
+    .navbar-link {
+        font-size: 1.1rem;
+        padding: 6px 0;
+        border-left: 4px solid #ebb747b4;
+        border-radius: 0 8px 8px 0;
+        background: rgba(236,240,241,0.04);
+        transition:  0.2s, color 0.2s, border-color 0.2s;
+    }
+    .navbar-link:hover {
+        color: #fff;
+        background: #ebb747b4;
+        border-left: 4px solid #ebb747b4;
+    }
+}
+
+@keyframes navbarLinksFadeIn {
+    from { opacity: 0; transform: translateY(-20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+.navbar {
+    border-radius: 0 0 18px 18px;
+    background: linear-gradient(135deg, #2c3e50 70%, #34495e 100%);
+    box-shadow: 0 4px 24px rgba(44,62,80,0.18);
+}
+
+.navbar-logo {
+    text-shadow: 1px 2px 8px #1a232b;
+    letter-spacing: 3px;
+}
+
+.navbar-link:hover {
+    color: #fff;
+    background: rgba(44,62,80,0.92);
+    border-left: 4px solid #ebb747b4;
+}
+.sumDays{
+    display: inline;
+}

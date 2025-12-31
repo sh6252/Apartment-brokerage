@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "1HdOYOs7uashylMPCW5zPCaAJZQ6+sbrReke0XosDpQiqHioPFshCqbD/LXZhY2XsE9yNbrcs+5Tf9I4q7mvuA==",
+  "success": true,
+  "projectFilePath": "H:\\תכנות ו תשפה\\קבוצה ו-2\\Shifi Lemberger\\project fullstack\\WebApplication1\\DTO\\DTO.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tichnut\\.nuget\\packages\\microsoft.aspnetcore.http.features\\5.0.17\\microsoft.aspnetcore.http.features.5.0.17.nupkg.sha512",
+    "C:\\Users\\tichnut\\.nuget\\packages\\microsoft.extensions.primitives\\5.0.1\\microsoft.extensions.primitives.5.0.1.nupkg.sha512",
+    "C:\\Users\\tichnut\\.nuget\\packages\\system.io.pipelines\\5.0.2\\system.io.pipelines.5.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

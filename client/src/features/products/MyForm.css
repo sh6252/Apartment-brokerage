@@ -1,0 +1,55 @@
+
+.form-container {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #a78528;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #bea92d;
+}
+.background {
+    background-image: url('../../assets/מפתח.jpg'); /* החלף בדרך לתמונה שלך */
+    background-size: cover; /* כדי לכסות את כל השטח */
+    background-position: center; /* מרכז את התמונה */
+    height: 100vh; /* גובה 100% של חלון התצוגה */
+    display: flex; /* כדי למרכז תוכן בקלות */
+    align-items: center; /* מרכז ישירות בגובה */
+    justify-content: center; /* מרכז ישירות ברוחב */
+    /* color: white; צבע הטקסט, בדוגמה זו לבן */
+    width: 1200px;
+    display: flex;
+}
+.massage{
+    direction: rtl;
+}
